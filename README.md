@@ -26,7 +26,7 @@ Or install from source:
 ```bash
 git clone https://github.com/UlugbekSalaev/UzMorphSegTok.git
 cd UzMorphSegTok
-pip install .
+pip install -r requirements.txt
 ```
 
 ---
