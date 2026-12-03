@@ -1,0 +1,13 @@
+include LICENSE
+include LICENSE-GPL-3.0.txt
+include README.md
+include README_PYPI.md
+include CITATION.cff
+recursive-include uzmorphsegtok/data *
+recursive-include uzmorphsegtok/models *.pt *.json
+prune data
+prune models
+prune results
+prune scripts
+prune uzseg
+prune paper

@@ -11,3 +11,9 @@
 
 The external files are downloaded by `scripts/s00_download_data.py` from their original sources and checked against
 fixed checksums.
+
+The installable package `uzmorphsegtok/` (PyPI: uzmorph-segtok) contains copies of three files so that it works
+without these steps: `uzmorphsegtok/data/affixes.csv` (MIT), `uzmorphsegtok/data/stems.csv` (the stem lexicon of
+step 1, byte-identical to `data/cse/stems.csv`; GPL-3.0, license text in `LICENSE-GPL-3.0.txt`) and
+`uzmorphsegtok/data/paradigm_stats.json` (statistics of step 2, counted on the Uzbek News Dataset; CC BY 4.0).
+See `uzmorphsegtok/data/LICENSES.md`.

@@ -1,22 +1,49 @@
 cff-version: 1.2.0
 message: "If you use this software, data splits or models, please cite the paper below."
-title: "UzMorphSegTok: CSE-constrained neural morphological segmentation and morphology-aware tokenization for Uzbek"
+title: "uzmorph-segtok (UzMorphSegTok): ending-constrained neural morphological segmentation and morphology-aware tokenization for Uzbek"
+type: software
 authors:
+  - family-names: Yusupov
+    given-names: Ozod
+    affiliation: "Sharof Rashidov Samarkand State University"
   - family-names: Salaev
     given-names: Ulugbek
     orcid: "https://orcid.org/0000-0003-3020-7099"
     affiliation: "Urgench State University named after Abu Rayhan Biruni"
-repository-code: "https://github.com/UlugbekSalaev/UzMorphSegTok"
+  - family-names: Yusupov
+    given-names: Rabbim
+    affiliation: "Jizzakh State Pedagogical University"
+  - family-names: Mamadjanov
+    given-names: Shukhrat
+    affiliation: "Tashkent International University"
+  - family-names: Kholikulov
+    given-names: Sherzod
+    affiliation: "Economic and Pedagogical University"
+repository-code: "https://github.com/UlugbekSalaev/uzmorph-segtok"
+url: "https://pypi.org/project/uzmorph-segtok/"
 license: MIT
-version: "1.0.0"
-date-released: "2026-11-08"
+version: "0.1.3"
+date-released: "2026-12-02"
+keywords:
+  - Uzbek
+  - morphological segmentation
+  - subword tokenization
+  - complete set of endings
 preferred-citation:
   type: article
   authors:
+    - family-names: Yusupov
+      given-names: Ozod
     - family-names: Salaev
       given-names: Ulugbek
       orcid: "https://orcid.org/0000-0003-3020-7099"
-  title: "CSE-Constrained Neural Morphological Segmentation and Morphology-Aware Tokenization for Uzbek"
-  journal: "Information"
+    - family-names: Yusupov
+      given-names: Rabbim
+    - family-names: Mamadjanov
+      given-names: Shukhrat
+    - family-names: Kholikulov
+      given-names: Sherzod
+  title: "Ending-Constrained Neural Morphological Segmentation and Morphology-Aware Tokenization for Uzbek"
+  journal: "IEEE Access"
   year: 2026
   notes: "Submitted"
